@@ -1,0 +1,279 @@
+body {
+    font-family: sans-serif,Arial;
+    color: #3f2860;
+    background-color:#EFF4F7;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+header {
+    color:#000000;
+    background-color: #bab0a0;
+    text-align: center;
+    height: 100px;
+}
+
+header > h1 {
+    padding-top: 16px;
+    line-height: 200%;
+}
+
+nav ul {
+    list-style: none;    
+}
+
+nav ul li{
+    display: inline;
+    padding: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    padding: 5px;
+}
+
+
+nav{
+    text-align: center;
+    padding:8px;
+    height:100px;
+    
+}
+
+nav ul li a:hover {
+    background-color:#7f869a;
+    color:#fff;
+
+}
+nav ul li a:visited{
+    color:#003366;
+
+}
+.active{
+    border-bottom:3px solid #32312f;
+    /* padding-bottom:16px; */
+}
+
+main {
+    margin-top:2%;
+    margin-bottom: auto;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding:16px;
+    border: 2px solid #a6a0ba;
+    border-radius: 20px;
+    
+}
+
+
+section {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #e4d8c5;
+   padding: 10px;
+    
+
+
+}
+
+
+.services {
+    float: left;
+    width: 47%;
+    min-height: 400px;
+    height: auto;
+    background-color: white;
+    padding: 24px 11px;
+    margin: 0 0 20px 15px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.services img {
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    width:80%;
+
+}
+
+.btn{
+    background-color: #B8195A;
+    color:#fff;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right:10px;
+    font-weight: 700;
+    font-size:16px;
+    border: 2px solid #B8195A;
+    text-transform: uppercase;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+p:has(.btn){text-align: center;}
+
+footer{
+    background-color: #a59c96;
+    font-size:0.9em;
+    text-align: center;
+    color:#000000;
+    padding:16px;
+    margin-top: 32px;
+
+
+    
+}
+
+footer a:hover{
+    background-color: #000000;
+    color:#fff;
+
+}
+
+.hamburger{
+    display: none;
+}
+
+.dateColor {
+    color: dodgerblue;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    width: 92%;
+    border: 3px solid #7f869a;
+    border-radius: 5px;
+}
+
+legend {
+    padding: 5px;
+    font-size: medium;
+    word-spacing: 4px;
+}
+
+input, textarea {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 0 5px;
+    border: 1px solid dodgerblue;
+}
+
+label {
+    display: block;
+    width: 100%;
+    margin: 1%;
+}
+
+input[type="submit"] {
+    background-color: #B8195A;
+    color: #fff;
+    margin: 2% 40%;
+    padding: 6px 10px;
+    font-weight: 700;
+    font-size: 16px;
+    border: 2px solid #B8195A;
+    min-width: 150px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+#schedule {
+    display: flow-root;
+}
+
+
+@media only screen and (max-width:768px){
+
+    header{
+        height:18vh;
+    }
+
+    header h1{
+        display: inline-block;
+        line-height:50%;
+        
+    }
+
+    .hamburger{
+    display: block;
+    float:right;
+    background-color: #7f869a;
+    padding: 2%;
+    opacity:0.5;
+    }
+
+    nav ul li {
+        display: block;
+        padding:10px;
+
+    }
+    nav ul li a {
+        display:block;
+        padding: 10px;
+        font-size:small;
+
+
+    }
+
+    .active {
+        border-bottom: 4px solid #333;
+        /* padding-bottom: 4px; */
+    }
+
+
+
+    #wrapper{
+        position:relative;
+
+    }
+    
+    nav{
+        position: absolute;
+        right:10px;
+        top:20px;
+    }
+
+    
+    .services {
+    float: left;
+    width:92%;
+    height: 400px;
+    background-color: white;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left:11px;
+    padding-right:11px;
+    margin-top: auto;
+    margin-right:auto;
+    margin-bottom:20px;
+    margin-left:15px;
+    border-radius: 20px;
+    box-sizing: border-box;
+
+
+
+}
+nav ul{
+    height: 0;
+    overflow: hidden;
+}
+
+nav ul.shownav{
+    height: 300px;
+}
+
+
+}
