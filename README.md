@@ -5,9 +5,9 @@ A full-stack web application developed using HTML, CSS, JavaScript, Node.js, and
 
 ## Overview
 
-MyApp is a web development project demonstrating the integration of frontend technologies with a Node.js and Express.js backend. The application serves frontend resources and handles HTTP requests through server-side routing.
+A web development project demonstrating the integration of frontend technologies with a Node.js and Express.js backend. The application serves frontend resources and handles HTTP requests through server-side routing.
 
-The project was developed to strengthen practical skills in JavaScript, server-side development, application structure and client-server communication.
+The project was developed to strengthen practical skills in JavaScript, server-side development, application structure, and client-server communication.
 
 ## Technologies Used
 
